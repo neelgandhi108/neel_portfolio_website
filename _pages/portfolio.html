@@ -1,0 +1,14 @@
+---
+layout: archive
+title: "Projects"
+permalink: /portfolio/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p>Selected flagship projects across large language models, quantitative finance, computer vision, genomics, multi-robot systems, and edge AI.</p>
+
+{% for post in site.portfolio %}
+  {% include archive-single.html %}
+{% endfor %}

@@ -1,0 +1,313 @@
+/* ==========================================================================
+   Custom AcademicPages Light-Mode Polish
+   ========================================================================== */
+
+/* Sidebar circular headshot */
+.author__avatar img {
+  width: 175px;
+  height: 175px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  border: 2px solid #e6e9ec;
+  padding: 3px;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.author__bio {
+  line-height: 1.5;
+  color: #4a5568;
+}
+
+/* Subtle award badge */
+.award-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0.35rem 0 0.5rem;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #8a5300;
+  background-color: #fef6e4;
+  border: 1px solid #f5d89a;
+  border-radius: 999px;
+}
+
+/* Tech stack & skill pills */
+.tech-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.tech-pill {
+  display: inline-block;
+  padding: 0.16rem 0.55rem;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: #334e68;
+  background-color: #f0f4f8;
+  border: 1px solid #d9e2ec;
+  border-radius: 999px;
+}
+
+/* Publication cards & metadata */
+.publication-card {
+  padding: 1rem 0 1.25rem;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.pub-venue {
+  margin: 0.25rem 0 0.45rem;
+  font-size: 0.92rem;
+  color: #4a5568;
+}
+
+.pub-citation {
+  margin: 0.5rem 0 0.75rem;
+  font-size: 0.85rem;
+  color: #5a6573;
+  line-height: 1.5;
+}
+
+/* Action links (Details, Paper, GitHub, Report) */
+.item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.item-action-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.72rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-decoration: none !important;
+  color: #2d3748 !important;
+  background-color: #f7fafc;
+  border: 1px solid #cbd5e0;
+  border-radius: 5px;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+
+  &:hover {
+    background-color: #edf2f7;
+    border-color: #a0aec0;
+  }
+}
+
+.item-action-link--primary {
+  color: #1f5c78 !important;
+  background-color: #eef6fa;
+  border-color: #b7d8e8;
+
+  &:hover {
+    background-color: #dceef7;
+    border-color: #7ab3cf;
+  }
+}
+
+/* Portfolio / Project cards */
+.project-card {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  padding: 1.15rem 1.2rem;
+  margin-bottom: 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #e6ebf1;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+  transition: box-shadow 0.18s ease, border-color 0.18s ease;
+
+  &:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
+  }
+
+  .archive__item-title {
+    margin-top: 0;
+  }
+}
+
+.project-card__media {
+  flex: 0 0 210px;
+  width: 210px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #edf2f7;
+  background: #f8fafc;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+  }
+}
+
+.archive__item-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+@media (max-width: 680px) {
+  .project-card {
+    flex-direction: column;
+  }
+
+  .project-card__media {
+    flex: none;
+    width: 100%;
+
+    img {
+      height: 185px;
+    }
+  }
+}
+
+/* Publication & Project detail hero image */
+.detail-figure {
+  margin: 1rem 0 1.25rem;
+  text-align: center;
+
+  img {
+    max-width: 100%;
+    max-height: 380px;
+    object-fit: contain;
+    border-radius: 6px;
+    border: 1px solid #e6ebf1;
+    background: #ffffff;
+    padding: 4px;
+  }
+}
+
+/* Experience & Education timeline cards */
+.exp-entry {
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 1rem;
+  background: #ffffff;
+  border: 1px solid #e6ebf1;
+  border-left: 3px solid #52adc8;
+  border-radius: 6px;
+}
+
+.exp-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.exp-org {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1a202c;
+}
+
+.exp-meta {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.exp-role {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #2b6cb0;
+  margin: 0.35rem 0 0.2rem;
+}
+
+.exp-role-dates {
+  font-weight: 400;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.exp-entry ul {
+  margin: 0.4rem 0 0.15rem 1.1rem;
+}
+
+.exp-entry li {
+  margin-bottom: 0.3rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+/* Homepage highlight cards */
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9rem;
+  margin: 1rem 0 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .highlight-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.highlight-card {
+  padding: 0.85rem 1rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+
+  strong {
+    display: block;
+    color: #1a202c;
+    margin-bottom: 0.2rem;
+  }
+
+  span {
+    font-size: 0.86rem;
+    color: #4a5568;
+    line-height: 1.4;
+  }
+}
+
+/* CV print utility bar */
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 0 1.25rem;
+}
+
+.cv-print-btn {
+  cursor: pointer;
+}
+
+/* Print-friendly CV output */
+@media print {
+  .masthead,
+  .sidebar,
+  .page__footer,
+  .cv-actions,
+  .item-actions {
+    display: none !important;
+  }
+
+  #main,
+  .archive,
+  .page {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+  }
+
+  .exp-entry {
+    break-inside: avoid;
+    border-color: #cbd5e0;
+  }
+}

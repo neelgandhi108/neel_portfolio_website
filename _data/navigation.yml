@@ -1,0 +1,16 @@
+# main navigation links
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Projects"
+    url: /portfolio/
+
+  - title: "Experience"
+    url: /experience/
+
+  - title: "Achievements"
+    url: /achievements/
+
+  - title: "CV"
+    url: /cv/
