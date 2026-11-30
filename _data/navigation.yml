@@ -1,5 +1,8 @@
 # main navigation links
 main:
+  - title: "About Me"
+    url: /
+
   - title: "Experience"
     url: /experience/
 
