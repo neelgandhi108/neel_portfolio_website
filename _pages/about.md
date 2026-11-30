@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "About Me"
-description: "Neel Gandhi — AI/ML Engineer at Google (Gemini Post-Training & Evals), Dartmouth CS M.S., Ex-Goldman Sachs & Mercedes-Benz USA. 9 research publications, talks, projects, and CV."
+description: "Neel Gandhi — AI/ML Engineer at Google (Gemini), Dartmouth CS M.S., Ex-Goldman Sachs & Mercedes-Benz USA. Publications, talks, projects, and CV."
 author_profile: true
 redirect_from:
   - /about/
