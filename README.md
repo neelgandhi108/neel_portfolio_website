@@ -2,7 +2,7 @@
 
 Personal website for **Neel Gandhi** (AI/ML Engineer at Google, M.S. CS at Dartmouth, Ex-Goldman Sachs & Mercedes-Benz USA), built with Jekyll and the [AcademicPages](https://github.com/academicpages/academicpages.github.io) theme.
 
-Live URL (once hosted on `neelgandhi108.github.io`): **https://neelgandhi108.github.io/**
+Live URL: **https://neelgandhi108.github.io/neel_portfolio_website/**
 
 ## Local Development
 

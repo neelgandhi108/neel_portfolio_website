@@ -13,13 +13,13 @@ title_separator          : "-"
 name                     : &name "Neel Gandhi"
 description              : &description "AI/ML Engineer at Google | M.S. CS @ Dartmouth | Ex-Goldman Sachs, Mercedes-Benz USA"
 url                      : "https://neelgandhi108.github.io"
-baseurl                  : "/neel-portfolio"
-repository               : "neelgandhi108/neel-portfolio"
+baseurl                  : "/neel_portfolio_website"
+repository               : "neelgandhi108/neel_portfolio_website"
 
 # Site Author - Controls what appears in the left-hand sidebar
 author:
   # Biographic information
-  avatar                 : "profile.jpg"
+  avatar                 : "profile.png"
   name                   : "Neel Gandhi"
   pronouns               :
   bio                    : "AI/ML Engineer @ Google (Gemini Post-Training & Evals) · M.S. CS @ Dartmouth · Ex-Goldman Sachs, Mercedes-Benz USA"
@@ -99,7 +99,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "/images/profile.jpg"
+og_image                 : "/images/profile.png"
 social:
   type                   : "Person"
   name                   : "Neel Gandhi"
