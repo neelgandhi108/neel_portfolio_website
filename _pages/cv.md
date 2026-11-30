@@ -69,6 +69,16 @@ redirect_from:
 {% endfor %}
 </ul>
 
+## Talks &amp; Presentations
+
+<ul>
+{% for post in site.talks reversed %}
+  <li>
+    <strong><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></strong> — <i>{{ post.venue }}</i> ({{ post.date | date: "%B %-d, %Y" }}){% if post.youtube_url %} · <a href="{{ post.youtube_url }}" target="_blank" rel="noopener noreferrer">YouTube</a>{% endif %}
+  </li>
+{% endfor %}
+</ul>
+
 ## Honors, Awards &amp; Scholarships
 
 * **Best IEEE Paper Award** — IEEE CONECCT (2021)

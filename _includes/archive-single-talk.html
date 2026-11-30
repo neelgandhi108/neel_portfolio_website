@@ -1,11 +1,5 @@
 {% include base_path %}
 
-{% if post.header.teaser %}
-  {% capture teaser %}{{ post.header.teaser }}{% endcapture %}
-{% else %}
-  {% assign teaser = site.teaser %}
-{% endif %}
-
 {% if post.id %}
   {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% else %}
@@ -13,30 +7,52 @@
 {% endif %}
 
 <div class="{{ include.type | default: "list" }}__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    {% if include.type == "grid" and teaser %}
-      <div class="archive__item-teaser">
-        <img src=
-          {% if teaser contains "://" %}
-            "{{ teaser }}"
-          {% else %}
-            "{{ teaser | prepend: "/images/" | prepend: base_path }}"
-          {% endif %}
-          alt="">
+  <article class="archive__item talk-card" itemscope itemtype="http://schema.org/CreativeWork">
+    {% if post.youtube_id %}
+      <div class="talk-card__media">
+        <a href="{{ post.youtube_url }}" target="_blank" rel="noopener noreferrer" aria-label="Watch {{ title | strip_html | escape_once }} on YouTube">
+          <img src="https://i.ytimg.com/vi/{{ post.youtube_id }}/hqdefault.jpg" alt="{{ title | strip_html | escape_once }}" loading="lazy">
+          <span class="talk-card__play" aria-hidden="true"><i class="fab fa-youtube"></i></span>
+        </a>
       </div>
     {% endif %}
-    <h2 class="archive__item-title" itemprop="headline">
-      {% if post.link %}
-        <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
-      {% else %}
+
+    <div class="archive__item-body">
+      <h2 class="archive__item-title" itemprop="headline">
         <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
+      </h2>
+
+      {% if post.award %}
+        <div class="award-badge"><i class="fas fa-award" aria-hidden="true"></i> {{ post.award }}</div>
       {% endif %}
-    </h2>
-    {% if post.read_time %}
-      <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</p>
-    {% endif %}
-    {% if post.date %}<p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {{ post.date | date: '%B %d, %Y' }}</p>{% endif %}
-    {% if post.venue %}<p class="archive__item-excerpt" itemprop="description">{{post.type}}, {{ post.venue }},  {{post.location}} {% endif %}
-    {% if post.excerpt %}<p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>{% endif %}
+
+      <p class="talk-meta">
+        {% if post.date %}
+          <span><i class="fas fa-calendar-alt" aria-hidden="true"></i> {{ post.date | date: "%B %-d, %Y" }}</span>
+        {% endif %}
+        {% if post.type %}
+          <span class="talk-meta__sep">·</span>
+          <span>{{ post.type }}</span>
+        {% endif %}
+      </p>
+
+      {% if post.venue %}
+        <p class="pub-venue"><i>{{ post.venue }}</i>{% if post.location %} · {{ post.location }}{% endif %}</p>
+      {% endif %}
+
+      {% if post.excerpt %}
+        <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: "<p>" | remove: "</p>" }}</p>
+      {% endif %}
+
+      <div class="item-actions">
+        <a class="item-action-link" href="{{ base_path }}{{ post.url }}">Watch &amp; Details</a>
+        {% if post.youtube_url %}
+          <a class="item-action-link item-action-link--youtube" href="{{ post.youtube_url }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube" aria-hidden="true"></i> Watch on YouTube</a>
+        {% endif %}
+        {% if post.paperurl %}
+          <a class="item-action-link item-action-link--primary" href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Paper</a>
+        {% endif %}
+      </div>
+    </div>
   </article>
 </div>

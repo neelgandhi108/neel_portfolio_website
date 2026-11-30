@@ -329,6 +329,139 @@
   }
 }
 
+/* Talks cards & responsive YouTube embeds */
+.talk-card {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  padding: 1.15rem 1.2rem;
+  margin-bottom: 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #e6ebf1;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+  transition: box-shadow 0.18s ease, border-color 0.18s ease;
+
+  &:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
+  }
+
+  .archive__item-title {
+    margin-top: 0;
+  }
+}
+
+.talk-card__media {
+  position: relative;
+  flex: 0 0 230px;
+  width: 230px;
+  aspect-ratio: 16 / 9;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  background: #0f172a;
+
+  a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+
+  img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    margin: 0 !important;
+    transition: transform 0.2s ease;
+  }
+
+  a:hover img {
+    transform: scale(1.03);
+  }
+}
+
+.talk-card__play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.22);
+  color: #ffffff;
+  font-size: 2.2rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  transition: background-color 0.2s ease;
+
+  .talk-card__media a:hover & {
+    background: rgba(15, 23, 42, 0.08);
+    color: #ff0000;
+  }
+}
+
+.talk-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.25rem 0 0.2rem;
+  font-size: 0.86rem;
+  color: #64748b;
+
+  i {
+    margin-right: 0.25rem;
+  }
+}
+
+.talk-meta__sep {
+  color: #cbd5e1;
+}
+
+.item-action-link--youtube {
+  color: #b91c1c !important;
+  background-color: #fef2f2;
+  border-color: #fecaca;
+
+  &:hover {
+    background-color: #fee2e2;
+    border-color: #fca5a5;
+  }
+}
+
+.talk-embed {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  margin: 1rem 0 1.4rem;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  background: #0f172a;
+
+  iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .talk-card {
+    flex-direction: column;
+  }
+
+  .talk-card__media {
+    flex: none;
+    width: 100%;
+  }
+}
+
 /* CV print utility bar */
 .cv-actions {
   display: flex;
