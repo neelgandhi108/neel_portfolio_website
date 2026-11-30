@@ -46,7 +46,7 @@ author_profile: true
 
 <div class="exp-entry">
   <div class="exp-logo">
-    <img src="{{ '/images/organizations/MercedesBenz.jpg' | relative_url }}" alt="Mercedes-Benz USA logo" loading="lazy">
+    <img src="{{ '/images/organizations/MercedesBenz.svg' | relative_url }}" alt="Mercedes-Benz USA logo">
   </div>
   <div class="exp-body">
     <div class="exp-header">
