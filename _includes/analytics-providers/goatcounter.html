@@ -1,0 +1,30 @@
+{% if site.analytics.goatcounter.code %}
+<script data-goatcounter="https://{{ site.analytics.goatcounter.code }}.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<noscript>
+  <img src="https://{{ site.analytics.goatcounter.code }}.goatcounter.com/count?p={{ page.url | prepend: site.baseurl | uri_escape }}" alt="" style="display:none">
+</noscript>
+<script>
+  document.addEventListener('click', function (e) {
+    if (!window.goatcounter || typeof window.goatcounter.count !== 'function') return;
+    var printBtn = e.target.closest('.cv-print-btn');
+    if (printBtn) {
+      window.goatcounter.count({ path: 'click-cv-print', title: 'CV Print / Save PDF', event: true });
+      return;
+    }
+    var link = e.target.closest('a[href]');
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    if (href.indexOf('mailto:') === 0) {
+      window.goatcounter.count({ path: 'click-email', title: 'Email Click', event: true });
+    } else if (/^https?:\/\//i.test(href) && link.hostname !== window.location.hostname) {
+      var label = (link.textContent || link.hostname).trim().slice(0, 60);
+      window.goatcounter.count({
+        path: 'outbound/' + link.hostname + link.pathname.slice(0, 80),
+        title: 'Outbound: ' + label,
+        event: true
+      });
+    }
+  });
+</script>
+{% endif %}

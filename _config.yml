@@ -113,7 +113,9 @@ social:
 
 # Analytics
 analytics:
-  provider               : false
+  provider               : "goatcounter" # false (default), "goatcounter", "google-analytics-4", "custom"
+  goatcounter:
+    code                 : "neelgandhi"
   google:
     tracking_id          :
 
