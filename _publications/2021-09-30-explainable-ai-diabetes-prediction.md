@@ -10,7 +10,7 @@ citation: "<strong>Neel Gandhi</strong>, Shakti Mishra. (2021). &quot;Explainabl
 ---
 
 <div class="detail-figure">
-  <img src="/images/publications/XAI.jpg" alt="Explainable AI for Diabetes Prediction">
+  <img src=\"{{ '/images/publications/XAI.jpg' | relative_url }}\" alt="Explainable AI for Diabetes Prediction">
 </div>
 
 ### Abstract

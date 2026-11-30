@@ -11,7 +11,7 @@ tech:
 ---
 
 <div class="detail-figure">
-  <img src="/images/projects/FinanceFormer.jpg" alt="FinanceFormer Portfolio Optimization">
+  <img src=\"{{ '/images/projects/FinanceFormer.jpg' | relative_url }}\" alt="FinanceFormer Portfolio Optimization">
 </div>
 
 ### Overview

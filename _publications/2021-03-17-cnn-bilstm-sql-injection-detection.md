@@ -10,7 +10,7 @@ citation: "<strong>Neel Gandhi</strong>, Jaykumar Patel, Rajdeepsinh Sisodiya, N
 ---
 
 <div class="detail-figure">
-  <img src="/images/publications/CNNBiLSTM.jpg" alt="CNN-BiLSTM SQL Injection Detection Architecture">
+  <img src=\"{{ '/images/publications/CNNBiLSTM.jpg' | relative_url }}\" alt="CNN-BiLSTM SQL Injection Detection Architecture">
 </div>
 
 ### Abstract

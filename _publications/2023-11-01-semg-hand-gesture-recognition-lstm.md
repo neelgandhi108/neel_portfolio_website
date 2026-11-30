@@ -11,7 +11,7 @@ citation: "<strong>Neel Gandhi</strong>, Shakti Mishra. (2023). &quot;Surface El
 ---
 
 <div class="detail-figure">
-  <img src="/images/publications/lstm.jpg" alt="sEMG Hand Gesture Recognition LSTM Architecture">
+  <img src=\"{{ '/images/publications/lstm.jpg' | relative_url }}\" alt="sEMG Hand Gesture Recognition LSTM Architecture">
 </div>
 
 ### Abstract

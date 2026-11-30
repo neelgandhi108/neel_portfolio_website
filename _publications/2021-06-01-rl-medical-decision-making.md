@@ -10,7 +10,7 @@ citation: "<strong>Neel Gandhi</strong>, Shakti Mishra. (2021). &quot;Applicatio
 ---
 
 <div class="detail-figure">
-  <img src="/images/publications/RLHealth.jpg" alt="Reinforcement Learning for Medical Decision Making">
+  <img src=\"{{ '/images/publications/RLHealth.jpg' | relative_url }}\" alt="Reinforcement Learning for Medical Decision Making">
 </div>
 
 ### Abstract

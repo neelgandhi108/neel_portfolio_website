@@ -43,8 +43,8 @@ My research spans **9 publications** across IEEE, Springer, MDPI, and CEUR-WS ve
 
 ## Explore
 
-- **[Experience](/experience/)** — Industry and research timeline across Google, Goldman Sachs, Mercedes-Benz USA, Dartmouth, and research labs.
-- **[Publications](/publications/)** — 9 papers across IEEE, Springer, MDPI, and CEUR-WS.
-- **[Projects](/portfolio/)** — Curated flagship work in LLMs, quantitative finance, computer vision, genomics, robotics, and edge AI.
-- **[Achievements](/achievements/)** — Awards, scholarships, certifications, and leadership.
-- **[CV](/cv/)** — Full print-friendly academic and engineering curriculum vitae.
+- **[Experience]({{ '/experience/' | relative_url }})** — Industry and research timeline across Google, Goldman Sachs, Mercedes-Benz USA, Dartmouth, and research labs.
+- **[Publications]({{ '/publications/' | relative_url }})** — 9 papers across IEEE, Springer, MDPI, and CEUR-WS.
+- **[Projects]({{ '/portfolio/' | relative_url }})** — Curated flagship work in LLMs, quantitative finance, computer vision, genomics, robotics, and edge AI.
+- **[Achievements]({{ '/achievements/' | relative_url }})** — Awards, scholarships, certifications, and leadership.
+- **[CV]({{ '/cv/' | relative_url }})** — Full print-friendly academic and engineering curriculum vitae.

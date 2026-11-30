@@ -11,7 +11,7 @@ tech:
 ---
 
 <div class="detail-figure">
-  <img src="/images/projects/GeneticVariant.jpg" alt="Genomic Variant Classification">
+  <img src=\"{{ '/images/projects/GeneticVariant.jpg' | relative_url }}\" alt="Genomic Variant Classification">
 </div>
 
 ### Overview

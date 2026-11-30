@@ -11,7 +11,7 @@ tech:
 ---
 
 <div class="detail-figure">
-  <img src="/images/projects/TINYML.jpg" alt="TinyML Speech Recognition">
+  <img src=\"{{ '/images/projects/TINYML.jpg' | relative_url }}\" alt="TinyML Speech Recognition">
 </div>
 
 ### Overview

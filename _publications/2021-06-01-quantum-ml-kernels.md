@@ -10,7 +10,7 @@ citation: "<strong>Neel Gandhi</strong>. (2021). &quot;Training Quantum Machine 
 ---
 
 <div class="detail-figure">
-  <img src="/images/publications/QuantumModel.jpg" alt="Training Quantum Machine Learning Models with Kernels">
+  <img src=\"{{ '/images/publications/QuantumModel.jpg' | relative_url }}\" alt="Training Quantum Machine Learning Models with Kernels">
 </div>
 
 ### Abstract

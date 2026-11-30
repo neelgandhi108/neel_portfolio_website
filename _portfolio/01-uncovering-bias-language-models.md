@@ -11,7 +11,7 @@ tech:
 ---
 
 <div class="detail-figure">
-  <img src="/images/projects/Stereoset.jpg" alt="Uncovering Bias in Language Models">
+  <img src=\"{{ '/images/projects/Stereoset.jpg' | relative_url }}\" alt="Uncovering Bias in Language Models">
 </div>
 
 ### Overview

@@ -10,7 +10,7 @@ citation: "Harshwardhan Yadav, Param Shah, <strong>Neel Gandhi</strong>, Tarjni 
 ---
 
 <div class="detail-figure">
-  <img src="/images/publications/Sound.jpg" alt="CNN and BiGRU Heartbeat Sound Classification Architecture">
+  <img src=\"{{ '/images/publications/Sound.jpg' | relative_url }}\" alt="CNN and BiGRU Heartbeat Sound Classification Architecture">
 </div>
 
 ### Abstract

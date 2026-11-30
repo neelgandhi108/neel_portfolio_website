@@ -11,7 +11,7 @@ citation: "<strong>Neel Gandhi</strong>, Shakti Mishra, Santosh Kumar Bharti, Ka
 ---
 
 <div class="detail-figure">
-  <img src="/images/publications/FEDML.jpg" alt="Federated Machine Learning for Healthcare Systems">
+  <img src=\"{{ '/images/publications/FEDML.jpg' | relative_url }}\" alt="Federated Machine Learning for Healthcare Systems">
 </div>
 
 ### Abstract

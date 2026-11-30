@@ -11,7 +11,7 @@ tech:
 ---
 
 <div class="detail-figure">
-  <img src="/images/projects/MultiRobot.jpg" alt="Multi-Robot Coordination for Heterogeneous Task Allocation">
+  <img src=\"{{ '/images/projects/MultiRobot.jpg' | relative_url }}\" alt="Multi-Robot Coordination for Heterogeneous Task Allocation">
 </div>
 
 ### Overview

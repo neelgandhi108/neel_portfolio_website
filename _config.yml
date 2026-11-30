@@ -13,8 +13,8 @@ title_separator          : "-"
 name                     : &name "Neel Gandhi"
 description              : &description "AI/ML Engineer at Google | M.S. CS @ Dartmouth | Ex-Goldman Sachs, Mercedes-Benz USA"
 url                      : "https://neelgandhi108.github.io"
-baseurl                  : ""
-repository               : "neelgandhi108/neelgandhi108.github.io"
+baseurl                  : "/neel-portfolio"
+repository               : "neelgandhi108/neel-portfolio"
 
 # Site Author - Controls what appears in the left-hand sidebar
 author:

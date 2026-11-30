@@ -11,7 +11,7 @@ tech:
 ---
 
 <div class="detail-figure">
-  <img src="/images/projects/COMPVISION.jpg" alt="Medical Image Segmentation">
+  <img src=\"{{ '/images/projects/COMPVISION.jpg' | relative_url }}\" alt="Medical Image Segmentation">
 </div>
 
 ### Overview

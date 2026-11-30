@@ -11,7 +11,7 @@ tech:
 ---
 
 <div class="detail-figure">
-  <img src="/images/projects/LowLight.jpg" alt="Low-Light Image Enhancement MIRNet-v2">
+  <img src=\"{{ '/images/projects/LowLight.jpg' | relative_url }}\" alt="Low-Light Image Enhancement MIRNet-v2">
 </div>
 
 ### Overview

@@ -10,7 +10,7 @@ citation: "<strong>Neel Gandhi</strong>. (2021). &quot;Stacked Ensemble Learning
 ---
 
 <div class="detail-figure">
-  <img src="/images/publications/Ensemble.jpg" alt="Stacked Ensemble Anomaly Detection in IoT">
+  <img src=\"{{ '/images/publications/Ensemble.jpg' | relative_url }}\" alt="Stacked Ensemble Anomaly Detection in IoT">
 </div>
 
 ### Abstract

@@ -12,7 +12,7 @@ tech:
 ---
 
 <div class="detail-figure">
-  <img src="/images/projects/RL.jpg" alt="Financial Stock Recommendation System">
+  <img src=\"{{ '/images/projects/RL.jpg' | relative_url }}\" alt="Financial Stock Recommendation System">
 </div>
 
 ### Overview

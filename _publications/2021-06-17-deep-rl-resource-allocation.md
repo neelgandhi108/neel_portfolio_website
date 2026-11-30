@@ -10,7 +10,7 @@ citation: "<strong>Neel Gandhi</strong>, Shakti Mishra. (2021). &quot;Modelling 
 ---
 
 <div class="detail-figure">
-  <img src="/images/publications/ModelRL.jpg" alt="Deep Reinforcement Learning Resource Allocation">
+  <img src=\"{{ '/images/publications/ModelRL.jpg' | relative_url }}\" alt="Deep Reinforcement Learning Resource Allocation">
 </div>
 
 ### Abstract
