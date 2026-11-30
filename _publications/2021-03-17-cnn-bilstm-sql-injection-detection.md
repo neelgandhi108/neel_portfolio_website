@@ -16,3 +16,5 @@ citation: "<strong>Neel Gandhi</strong>, Jaykumar Patel, Rajdeepsinh Sisodiya, N
 ### Abstract
 
 SQL injection (SQLI) attacks remain a critical cybersecurity threat capable of exposing, altering, or deleting sensitive database records, and rule-based filters struggle to catch novel malicious query patterns. This paper proposes a hybrid CNN-BiLSTM architecture for SQLI detection that captures both local n-gram signatures and bidirectional sequential query structure, achieving 98% accuracy and outperforming traditional machine learning baselines across accuracy, precision, recall, and F1 score.
+
+**Talk Recording**: Watch the [IEEE ICCIKE'21 conference presentation]({{ '/talks/2021-07-28-ieee-iccike-2021' | relative_url }}).

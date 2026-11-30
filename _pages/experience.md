@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Experience & Education"
+description: "Career and education of Neel Gandhi: AI/ML Software Engineer at Google (Gemini), Ex-Goldman Sachs Quantitative AI, Mercedes-Benz USA, Dartmouth College M.S. CS, DHMC, IIT Gandhinagar, and IIIT-Naya Raipur."
 permalink: /experience/
 author_profile: true
 ---

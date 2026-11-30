@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Curriculum Vitae"
+description: "Curriculum Vitae of Neel Gandhi — AI/ML Software Engineer at Google, Ex-Goldman Sachs, Mercedes-Benz USA, Dartmouth College M.S. CS, technical skills, 9 publications, and 6 talks."
 permalink: /cv/
 author_profile: true
 redirect_from:

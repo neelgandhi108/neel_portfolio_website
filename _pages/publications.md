@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Publications"
+description: "9 peer-reviewed publications by Neel Gandhi across IEEE, Springer, MDPI, and CEUR-WS on federated learning, deep reinforcement learning, explainable AI, healthcare ML, and IoT security, including Best IEEE and Best Springer Paper Awards."
 permalink: /publications/
 author_profile: true
 ---

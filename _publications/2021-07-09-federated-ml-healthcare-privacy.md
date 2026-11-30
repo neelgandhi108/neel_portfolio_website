@@ -17,3 +17,5 @@ citation: "<strong>Neel Gandhi</strong>, Shakti Mishra, Santosh Kumar Bharti, Ka
 ### Abstract
 
 Machine learning has substantially advanced clinical diagnosis and prognosis, yet centralizing sensitive patient records raises severe privacy concerns. We propose a horizontal federated learning framework for preliminary cancer text classification across multiple healthcare institutions without sharing raw patient data. We systematically evaluate RNN, Bi-RNN, GRU, and LSTM architectures across varying institution counts and data distributions, demonstrating privacy-preserving collaborative training across distributed clinical settings.
+
+**Talk Recording**: Watch the [IEEE CONECCT Best Paper Award presentation]({{ '/talks/2021-06-30-ieee-conecct' | relative_url }}).

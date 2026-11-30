@@ -9,9 +9,9 @@
 # Basic Site Settings
 locale                   : "en-US"
 title                    : "Neel Gandhi"
-title_separator          : "-"
+title_separator          : "—"
 name                     : &name "Neel Gandhi"
-description              : &description "AI/ML Engineer at Google | M.S. CS @ Dartmouth | Ex-Goldman Sachs, Mercedes-Benz USA"
+description              : &description "Neel Gandhi — AI/ML Engineer at Google (Gemini Post-Training & Evals), M.S. CS from Dartmouth College, Ex-Goldman Sachs & Mercedes-Benz USA. Publications, talks, projects, and CV."
 url                      : "https://neelgandhi108.github.io"
 baseurl                  : "/neel_portfolio_website"
 repository               : "neelgandhi108/neel_portfolio_website"
@@ -26,7 +26,7 @@ author:
   location               : "San Francisco Bay Area, CA"
   employer               : "Google"
   uri                    :
-  email                  : "neelgandhi210@gmail.com"
+  email                  : "neelgandhi11@gmail.com"
 
   # Academic websites
   arxiv                  :
@@ -99,7 +99,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "/images/profile.png"
+og_image                 : "profile.png"
 social:
   type                   : "Person"
   name                   : "Neel Gandhi"
@@ -108,6 +108,7 @@ social:
     - "https://github.com/neelgandhi108"
     - "https://scholar.google.com/citations?user=luzHFIcAAAAJ&hl=en"
     - "https://orcid.org/0000-0003-1758-1764"
+    - "https://appliedaisummit.org/applied-healthcare-ai-summit-2026/"
 
 
 # Analytics

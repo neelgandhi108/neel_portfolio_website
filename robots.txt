@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /categories/
+Disallow: /tags/
+Disallow: /collection-archive/
+Disallow: /page-archive/
+
+Sitemap: https://neelgandhi108.github.io/neel_portfolio_website/sitemap.xml

@@ -16,3 +16,5 @@ citation: "<strong>Neel Gandhi</strong>, Shakti Mishra. (2021). &quot;Explainabl
 ### Abstract
 
 With the growing adoption of machine learning in healthcare, explainable AI (XAI) is essential for helping clinicians verify and trust model predictions. This paper investigates model-agnostic interpretability methods for diabetes prediction, transforming black-box classifiers into transparent decision-support tools by surfacing the clinical features driving individual and global risk predictions.
+
+**Talk Recording**: Watch the [Springer ICMLBDA conference presentation]({{ '/talks/2021-08-14-springer-icmlbda' | relative_url }}).

@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Achievements, Certifications & Leadership"
+description: "Awards, scholarships, certifications, and leadership of Neel Gandhi: Best IEEE Paper Award, Best Springer Paper Award, Dartmouth Full-Ride Merit Scholarship, Udacity Nanodegrees, DeepLearning.AI, and GDSC ML Lead."
 permalink: /achievements/
 author_profile: true
 ---
