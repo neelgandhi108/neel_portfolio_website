@@ -21,12 +21,6 @@ redirect_from:
   {% endcomment %}
 </div>
 
-## Education
-
-* **Dartmouth College**, Hanover, NH — *M.S. in Computer Science* (2022–2024)
-  * Dartmouth Full-Ride Merit-Based Scholarship (2022–2024); Michael Student Living Scholarship (2022–2023).
-* **Pandit Deendayal Energy University (PDEU)**, Gandhinagar, India — *B.Tech. in Information and Communication Technology* (2018–2022)
-
 ## Experience
 
 * **Google** — *Software Engineer III – AI/ML* (Jan 2026 – Present, California, USA)
@@ -53,6 +47,12 @@ redirect_from:
   * DDQN bandwidth distribution for 5G heterogeneous wireless networks (-80% outages).
 * **ICMR – CiBiod** — *Data Science Researcher and Web Developer* (Jun 2020 – Sep 2020)
   * Malady prediction platform for 1,000+ patients (Python, Flask, SQL, Kafka, Spark).
+
+## Education
+
+* **Dartmouth College**, Hanover, NH — *M.S. in Computer Science* (2022–2024)
+  * Dartmouth Full-Ride Merit-Based Scholarship (2022–2024); Michael Student Living Scholarship (2022–2023).
+* **Pandit Deendayal Energy University (PDEU)**, Gandhinagar, India — *B.Tech. in Information and Communication Technology* (2018–2022)
 
 ## Technical Skills
 

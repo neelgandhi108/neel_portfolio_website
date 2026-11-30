@@ -1,13 +1,13 @@
 # main navigation links
 main:
+  - title: "Experience"
+    url: /experience/
+
   - title: "Publications"
     url: /publications/
 
   - title: "Projects"
     url: /portfolio/
-
-  - title: "Experience"
-    url: /experience/
 
   - title: "Achievements"
     url: /achievements/
